@@ -3,7 +3,8 @@
 VMWaren NAT-verkossa on CP/IP -verkon ydinpalvelut. Koulun koneissa verkko on seuraavanlainen:
 
 
-![VMWareNATVerkko1 drawio](https://github.com/ElinaSa/Kyberturva/assets/156064412/7a38905e-9a4a-4bd3-89d4-765a6daa5743)
+![VMWareNATVerkko2 drawio](https://github.com/ElinaSa/Kyberturva/assets/156064412/cbbad545-2b80-43d9-b129-7b03b52dfd79)
+
 
 **VMWaren-virtuaalinen lähiverkko**
 
