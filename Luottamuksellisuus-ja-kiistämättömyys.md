@@ -1,4 +1,4 @@
-Windows-järjestelmän luottamuksellisuus
+# Windows-järjestelmän luottamuksellisuus
 Suuremmissa yritysjärjestelmissä luottamuksellisuutta ylläpidetään määrittelemällä resursseihin käyttöoikeuksia. Käyttöoikeudet annetaan käyttäjätunnuksille, joita ylläpidetään hakemistopalvelimien (directory server) avulla. Tiedostoille ja hakemistoille määritellään käyttöikeus, joka mahdollistaa tietojen lukemisen, muokkaamisen tai poistamisen. Windows-pohjaisissa laitteissa käyttöoikeuksia määritellään kahdella eri tasolla:
 
 Jakotason oikeudet (share level security) mahdollistavat tiedon (kansion) jakamisen verkon käyttäjille. Oikeus tasot ovat suurpiirteisiä: lukuoikeudet tai kaikki oikeudet. Annetaan yleensä kaikille käyttäjille (every one) tai kirjautuneille käyttäjille (authenticated users).
