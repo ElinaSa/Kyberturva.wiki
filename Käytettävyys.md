@@ -35,23 +35,14 @@ Taulukosta nähdään, että liikenne menee omalta reitittimeltä eli oletusyhdy
 
 Jos reitinselvitys katkeaa heti alkuunsa, vika on lähimmässä reitittimessä tai koneen IP-asetuksissa. Omat asetukset tarkistetaan `ipconfig`-komennolla. Jos reitittimen IP-osoite (default gateway) on oikein, selvitetään onko se käynnissä ja verkossa. Sen voi tehdä esim. PING-komennolla. Jos kaapeli on irti tai reititin ei ole päällä sen MAC-osoitetta ei löydy silloin ARP-välimuistista. Asian voi tarkistaa `arp -a`-komennolla. Se antaa esim. seuraavan taulukon:
 
-Interface: 192.168.231.100 --- 0xe
-  Internet Address      Physical Address      Type
-  192.168.231.1         c8-cb-b8-de-6b-00     dynamic
-  192.168.231.102       84-a9-3e-8c-24-89     dynamic
-  192.168.231.104       84-a9-3e-8c-24-92     dynamic
-  192.168.231.106       84-a9-3e-8c-21-16     dynamic
-  192.168.231.108       84-a9-3e-8c-24-26     dynamic
-  192.168.231.110       84-a9-3e-8c-24-70     dynamic
+![image](https://github.com/ElinaSa/Kyberturva/assets/156064412/ea5844a6-d501-4687-a4b9-6018302c3a7c)
+
+
 Taulukosta nähdään, että 192.168.231.1 on ilmoittanut MAC-osoitteekseen c8-cb-b8-de-6b-00, joten kaapeli on kiinni ja laitteen virrat ovat päällä.
 
 Virhe voi olla koneen reititystaulussa. Sen sisältö selvitetään seuraavaksi route print-komennolla, joka antaa seuraavan vastauksen:
 
-| IPv4 Route Table |
-| =========================================================================== |
-| Active Routes:
-| Network Destination | Netmask | Gateway | Interface | Metric |
-| 0.0.0.0 | 0.0.0.0 | 192.168.231.1 | 192.168.231.100 | 25 |
+![image](https://github.com/ElinaSa/Kyberturva/assets/156064412/d47e0e73-867b-4d42-84fe-2079726f65a0)
 
 Reititystaulun ensimmäinen rivi kertoo, että kaikkien listaamattomien verkkojen liikenne ohjataan reitittimen 192.168.231.1 kautta ja että verkkokortilla 192.168.231.100 on siihen suhteellisen nopea yhteys (Metric 25).
 
