@@ -23,6 +23,8 @@ DNS-palvelu toimii, koska ping kertoo palvelimen IP-osoitteen `10.66.0.21`. Myö
 ## DNS-vikojen selvittäminen
 Komennolla `nslookup` saa yhteyden omissa asetuksissa määriteltyyn nimipalvelimeen. Seuraavassa esimerkissä kysytään Rasekon web-palvelimen tietoja:
 
+![image](https://github.com/ElinaSa/Kyberturva/assets/156064412/eda53e51-34d8-48a8-8b3e-d9b377eb19f1)
+
 C:\Users\mikavainio>nslookup
 Default Server:  DC1.starasoft.intra
 Address:  10.66.0.2
