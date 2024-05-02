@@ -1,5 +1,5 @@
 # Verkkoyhteyksien testaaminen
-Verkkoyhteyksien toimivuutta voidaan testa käyttöjärjestelmän peruskomentojen avulla. Suurin osa toiminnoista pitää suorittaa järjestelmänvalvojan oikeuksin.
+Verkkoyhteyksien toimivuutta voidaan testata käyttöjärjestelmän peruskomentojen avulla. Suurin osa toiminnoista pitää suorittaa järjestelmänvalvojan oikeuksin.
 
 ## Verkkoasetukset
 - Käytössä olevat verkkoasetukset saadaan komennolla `ipconfig /all`.
@@ -49,3 +49,5 @@ Reititystaulun ensimmäinen rivi kertoo, että kaikkien listaamattomien verkkoje
 > :warning: Tämä ns. kustannus (Metric) vaihtelee eri käyttöjärjestelmissä. Nykyisessä Windows:n reititystaulussa suuremmat numerot tarkoittavat parempaa nopeutta. Monissa muissa järjestelmissä pieni numero merkitsee nopeampaa yhteyttä ja 255 tarkoittaa saavuttamatonta verkkoa eli katkennutta yhteyttä. Uusimmissa Windows-versioissa kustannukset kuvaavat verkon nopeutta.
 
 Seuraavaksi selvitetään, onko palomuurissa virheellinen sääntö joka estää yhteyden muodostamisen.
+
+`kuvat kopioitu opettajan repositoriosta https://github.com/Raision-seudun-koulutuskuntayhtyma/Kyberturva/wiki/K%C3%A4ytett%C3%A4vyys`
