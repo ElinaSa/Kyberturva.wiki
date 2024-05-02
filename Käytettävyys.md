@@ -1,13 +1,13 @@
-Verkkoyhteyksien testaaminen
+# Verkkoyhteyksien testaaminen
 Verkkoyhteyksien toimivuutta voidaan testa käyttöjärjestelmän peruskomentojen avulla. Suurin osa toiminnoista pittää suorittaa järjestelmänvalvojan oikeuksin.
 
-Verkkoasetukset
+## Verkkoasetukset
 Käytössä olevat verkkoasetukset saadaan komennolla ipconfig /all.
 DHCP-palvelimelta saadut verkkoasetukset nollataan komennolla ipconfig /release.
 Uudet asetukset pyydetään komennolla ipconfig /renew
 💡 Parametri, jonka eteen tulee kauttaviiva (/) on nimeltään valitsin (switch). Windows- ja DOS-komennot käyttävät valitsimia. Osa verkkokomennoista periytyy UNIX-käyttöjärjestelmästä ja siksi osassa komentoja käytetään tavuviivaa parametrien edessä. Esim. arp -a. Komennot voivat myös olla useammasta osasta koostuvia, esim. route print.
 
-Yhteyden muodostuminen
+## Yhteyden muodostuminen
 Yhteyden muodostuminen edellyttää nimenselvityksen ja reitityksen oikeaa toimintaa. Testaamiseen käytetään PING-komentoa (Packet Internet Gropher).
 
 Esim. komento ping www.raseko.fi selvittää, vastaako Rasekon web-palvelin.
@@ -28,7 +28,7 @@ DNS-palvelu toimii, koska ping kertoo palvelimen IP-osoitteen 10.66.0.21. Myös 
 
 ⚠️ PING-komento käyttää ICMP-protokollaa (Internet Control Message Protocol), jossa ei ole porttinumeroita. Tästä syystä NAT-palvelua käytettäessä vastauksia ei välttämättä saada, koska NAT-palvelin ohjaa vastaukset väärälle koneelle.
 
-DNS-vikojen selvittäminen
+## DNS-vikojen selvittäminen
 Komennolla nslookup saa yhteyden omissa asetuksissa määriteltyyn nimipalvelimeen. Seuraavassa esimerkissä kysytään Rasekon web-palvelimen tietoja:
 
 C:\Users\mikavainio>nslookup
@@ -48,7 +48,7 @@ Addresses:  2a01:4f9:4b:2349::2
 Aliases:  www.raseko.fi
 Vastaus saatiin oman nimipalvelimen välimuistista (non-authoritative answer). Vastauksesta selviää, että palvelimen todellinen nimi on fi-rantala.seravo.com ja että sillä on 2 IPv6-osoittetta ja 2 IPv4 osoitetta.
 
-Reititysongelmien selvittäminen
+## Reititysongelmien selvittäminen
 Jos nimenselvityksessä ei ole ongelmia, lähdetään selvittämään, miksi yhteyttä ei voi muodostaa. Yleensä aloitetaan selvittämällä, kuinka pitkälle reititys toimii: onko vika omassa verkossa vai operaattorin verkossa tai kenties syvemmällä internetissä. Selvitys tehdään tracert-komennolla:
 
 C:\Users\mikavainio>tracert www.raseko.fi
