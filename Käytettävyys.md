@@ -81,11 +81,11 @@ Taulukosta nähdään, että 192.168.231.1 on ilmoittanut MAC-osoitteekseen c8-c
 
 Virhe voi olla koneen reititystaulussa. Sen sisältö selvitetään seuraavaksi route print-komennolla, joka antaa seuraavan vastauksen:
 
-** IPv4 Route Table
-** ===========================================================================
-** Active Routes:
-** Network Destination        Netmask          Gateway       Interface  Metric
-         **  0.0.0.0          0.0.0.0    192.168.231.1  192.168.231.100     25
+| IPv4 Route Table |
+| =========================================================================== |
+| Active Routes:
+| Network Destination | Netmask | Gateway | Interface | Metric |
+| 0.0.0.0 | 0.0.0.0 | 192.168.231.1 | 192.168.231.100 | 25 |
 
 Reititystaulun ensimmäinen rivi kertoo, että kaikkien listaamattomien verkkojen liikenne ohjataan reitittimen 192.168.231.1 kautta ja että verkkokortilla 192.168.231.100 on siihen suhteellisen nopea yhteys (Metric 25).
 
