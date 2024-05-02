@@ -16,12 +16,12 @@ Esim. komento `ping www.raseko.fi` selvittää, vastaako Rasekon web-palvelin.
 ![image](https://github.com/ElinaSa/Kyberturva/assets/156064412/928896f1-ad9e-41bd-9f1a-d1471c76d67c)
 
 
-DNS-palvelu toimii, koska ping kertoo palvelimen IP-osoitteen 10.66.0.21. Myös yhteys on kunnossa koska kaikkiin neljä lähetettyä testipakettia tulivat takaisin lähettäjälle.
+DNS-palvelu toimii, koska ping kertoo palvelimen IP-osoitteen `10.66.0.21`. Myös yhteys on kunnossa koska kaikkiin neljä lähetettyä testipakettia tulivat takaisin lähettäjälle.
 
 ⚠️ PING-komento käyttää ICMP-protokollaa (Internet Control Message Protocol), jossa ei ole porttinumeroita. Tästä syystä NAT-palvelua käytettäessä vastauksia ei välttämättä saada, koska NAT-palvelin ohjaa vastaukset väärälle koneelle.
 
 ## DNS-vikojen selvittäminen
-Komennolla nslookup saa yhteyden omissa asetuksissa määriteltyyn nimipalvelimeen. Seuraavassa esimerkissä kysytään Rasekon web-palvelimen tietoja:
+Komennolla `nslookup` saa yhteyden omissa asetuksissa määriteltyyn nimipalvelimeen. Seuraavassa esimerkissä kysytään Rasekon web-palvelimen tietoja:
 
 C:\Users\mikavainio>nslookup
 Default Server:  DC1.starasoft.intra
