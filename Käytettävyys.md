@@ -25,7 +25,7 @@ Komennolla `nslookup` saa yhteyden omissa asetuksissa määriteltyyn nimipalveli
 
 ![image](https://github.com/ElinaSa/Kyberturva/assets/156064412/eda53e51-34d8-48a8-8b3e-d9b377eb19f1)
 
-Vastaus saatiin oman nimipalvelimen välimuistista (non-authoritative answer). Vastauksesta selviää, että palvelimen todellinen nimi on fi-rantala.seravo.com ja että sillä on 2 IPv6-osoittetta ja 2 IPv4 osoitetta.
+Vastaus saatiin oman nimipalvelimen välimuistista (non-authoritative answer). Vastauksesta selviää, että palvelimen todellinen nimi on `fi-rantala.seravo.com` ja että sillä on 2 IPv6-osoittetta ja 2 IPv4 osoitetta.
 
 ## Reititysongelmien selvittäminen
 Jos nimenselvityksessä ei ole ongelmia, lähdetään selvittämään, miksi yhteyttä ei voi muodostaa. Yleensä aloitetaan selvittämällä, kuinka pitkälle reititys toimii: onko vika omassa verkossa vai operaattorin verkossa tai kenties syvemmällä internetissä. Selvitys tehdään tracert-komennolla:
