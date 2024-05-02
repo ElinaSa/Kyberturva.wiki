@@ -38,14 +38,14 @@ Jos reitinselvitys katkeaa heti alkuunsa, vika on lähimmässä reitittimessä t
 ![image](https://github.com/ElinaSa/Kyberturva/assets/156064412/ea5844a6-d501-4687-a4b9-6018302c3a7c)
 
 
-Taulukosta nähdään, että 192.168.231.1 on ilmoittanut MAC-osoitteekseen c8-cb-b8-de-6b-00, joten kaapeli on kiinni ja laitteen virrat ovat päällä.
+Taulukosta nähdään, että `192.168.231.1` on ilmoittanut MAC-osoitteekseen `c8-cb-b8-de-6b-00`, joten kaapeli on kiinni ja laitteen virrat ovat päällä.
 
-Virhe voi olla koneen reititystaulussa. Sen sisältö selvitetään seuraavaksi route print-komennolla, joka antaa seuraavan vastauksen:
+Virhe voi olla koneen reititystaulussa. Sen sisältö selvitetään seuraavaksi `route print`-komennolla, joka antaa seuraavan vastauksen:
 
 ![image](https://github.com/ElinaSa/Kyberturva/assets/156064412/d47e0e73-867b-4d42-84fe-2079726f65a0)
 
-Reititystaulun ensimmäinen rivi kertoo, että kaikkien listaamattomien verkkojen liikenne ohjataan reitittimen 192.168.231.1 kautta ja että verkkokortilla 192.168.231.100 on siihen suhteellisen nopea yhteys (Metric 25).
+Reititystaulun ensimmäinen rivi kertoo, että kaikkien listaamattomien verkkojen liikenne ohjataan reitittimen `192.168.231.1` kautta ja että verkkokortilla `192.168.231.100` on siihen suhteellisen nopea yhteys (Metric 25).
 
-⚠️ Tämä ns. kustannus (Metric) vaihtelee eri käyttöjärjestelmissä. Nykyisessä Windows:n reititystaulussa suuremmat numerot tarkoittavat parempaa nopeutta. Monissa muissa järjestelmissä pieni numero merkitsee nopeampaa yhteyttä ja 255 tarkoittaa saavuttamatonta verkkoa eli katkennutta yhteyttä. Uusimmissa Windows-versioissa kustannukset kuvaavat verkon nopeutta.
+> :warning: Tämä ns. kustannus (Metric) vaihtelee eri käyttöjärjestelmissä. Nykyisessä Windows:n reititystaulussa suuremmat numerot tarkoittavat parempaa nopeutta. Monissa muissa järjestelmissä pieni numero merkitsee nopeampaa yhteyttä ja 255 tarkoittaa saavuttamatonta verkkoa eli katkennutta yhteyttä. Uusimmissa Windows-versioissa kustannukset kuvaavat verkon nopeutta.
 
 Seuraavaksi selvitetään, onko palomuurissa virheellinen sääntö joka estää yhteyden muodostamisen.
