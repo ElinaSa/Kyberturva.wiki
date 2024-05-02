@@ -28,22 +28,12 @@ Komennolla `nslookup` saa yhteyden omissa asetuksissa määriteltyyn nimipalveli
 Vastaus saatiin oman nimipalvelimen välimuistista (non-authoritative answer). Vastauksesta selviää, että palvelimen todellinen nimi on `fi-rantala.seravo.com` ja että sillä on 2 IPv6-osoittetta ja 2 IPv4 osoitetta.
 
 ## Reititysongelmien selvittäminen
-Jos nimenselvityksessä ei ole ongelmia, lähdetään selvittämään, miksi yhteyttä ei voi muodostaa. Yleensä aloitetaan selvittämällä, kuinka pitkälle reititys toimii: onko vika omassa verkossa vai operaattorin verkossa tai kenties syvemmällä internetissä. Selvitys tehdään tracert-komennolla:
+Jos nimenselvityksessä ei ole ongelmia, lähdetään selvittämään, miksi yhteyttä ei voi muodostaa. Yleensä aloitetaan selvittämällä, kuinka pitkälle reititys toimii: onko vika omassa verkossa vai operaattorin verkossa tai kenties syvemmällä internetissä. Selvitys tehdään `tracert`-komennolla:
+![image](https://github.com/ElinaSa/Kyberturva/assets/156064412/32cd3e7a-8fa0-42ab-808c-e73cc6b726ba)
 
-C:\Users\mikavainio>tracert www.raseko.fi
+Taulukosta nähdään, että liikenne menee omalta reitittimeltä eli oletusyhdyskäytävältä (`192.168.231.1`) toiselle intranet-osoitteella varustetulle reitittimelle `192.168.66.1` ja sieltä operaattorin (DNA) reitittimelle. Reitittimet, joiden nimessä on `ficix.fi` ovat eri operaattoreiden verkkoja yhdistäviä reitittimiä. FICIX on lyhenne sanoista **Finish Comercial Internet eXchange**.
 
-Tracing route to fi-rantala.seravo.com [135.181.132.118]
-over a maximum of 30 hops:
-
-  1    <1 ms    <1 ms    <1 ms  192.168.231.1
-  2     3 ms     1 ms    <1 ms  192.168.66.1
-  3     1 ms     1 ms     1 ms  62-183-143-129.co.dnainternet.fi [62.183.143.129]
-  4     8 ms     1 ms     1 ms  rai1-sr21.net.dnaip.fi [62.78.100.209]
-  5     4 ms     4 ms     4 ms  dna.ficix1.ficix.fi [193.110.226.20]
-  6    20 ms     5 ms     5 ms  hetzner.ficix1.ficix.fi [193.110.226.44]
-Taulukosta nähdään, että liikenne menee omalta reitittimeltä eli oletusyhdyskäytävältä (192.168.231.1) toiselle intranet-osoitteella varustetulle reitittimelle 192.168.66.1 ja sieltä operaattorin (DNA) reitittimelle. Reitittimet, joiden nimessä on ficix.fi ovat eri operaattoreiden verkkoja yhdistäviä reitittimiä. FICIX on lyhenne sanoista Finish Comercial Interet eXchange
-
-Jos reitinselvitys katkeaa heti alkuunsa, vika on lähimmässä reitittimessä tai koneen IP-asetuksissa. Omat asetukset tarkistetaan ipconfig-komennolla. Jos reitittimen IP-osoite (default gateway) on oikein, selvitetään onko se käynnissä ja verkossa. Sen voi tehdä esim. PING-komennolla. Jos kaapeli on irti tai reititin ei ole päällä sen MAC-osoitetta ei löydy silloin ARP-välimuistista. Asian voi tarkistaa arp -a-komennolla. Se antaa esim. seuraavan taulukon:
+Jos reitinselvitys katkeaa heti alkuunsa, vika on lähimmässä reitittimessä tai koneen IP-asetuksissa. Omat asetukset tarkistetaan `ipconfig`-komennolla. Jos reitittimen IP-osoite (default gateway) on oikein, selvitetään onko se käynnissä ja verkossa. Sen voi tehdä esim. PING-komennolla. Jos kaapeli on irti tai reititin ei ole päällä sen MAC-osoitetta ei löydy silloin ARP-välimuistista. Asian voi tarkistaa `arp -a`-komennolla. Se antaa esim. seuraavan taulukon:
 
 Interface: 192.168.231.100 --- 0xe
   Internet Address      Physical Address      Type
