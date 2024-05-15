@@ -13,18 +13,10 @@ Yhteyden muodostuminen edellyttää nimenselvityksen ja reitityksen oikeaa toimi
 
 Esim. komento `ping www.raseko.fi` selvittää, vastaako Rasekon web-palvelin.
 
-C:\Users\mikavainio>ping ict-opinnot.starasoft.intra
+![image](https://github.com/ElinaSa/Kyberturva/assets/156064412/bcdc55b3-0c78-4afb-b3bd-d95931949cc6)
 
-Pinging stara-sps19.starasoft.intra [10.66.0.21] with 32 bytes of data:
-Reply from 10.66.0.21: bytes=32 time<1ms TTL=127
-Reply from 10.66.0.21: bytes=32 time<1ms TTL=127
-Reply from 10.66.0.21: bytes=32 time<1ms TTL=127
-Reply from 10.66.0.21: bytes=32 time=1ms TTL=127
 
-Ping statistics for 10.66.0.21:
-    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
-Approximate round trip times in milli-seconds:
-    Minimum = 0ms, Maximum = 1ms, Average = 0ms
+
 
 
 DNS-palvelu toimii, koska ping kertoo palvelimen IP-osoitteen `10.66.0.21`. Myös yhteys on kunnossa koska kaikkiin neljä lähetettyä testipakettia tulivat takaisin lähettäjälle.
