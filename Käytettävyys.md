@@ -13,7 +13,8 @@ Yhteyden muodostuminen edellyttää nimenselvityksen ja reitityksen oikeaa toimi
 
 Esim. komento `ping www.raseko.fi` selvittää, vastaako Rasekon web-palvelin.
 
-![image](https://github.com/ElinaSa/Kyberturva/assets/156064412/928896f1-ad9e-41bd-9f1a-d1471c76d67c)
+![image](https://github.com/ElinaSa/Kyberturva/assets/156064412/07e54554-ab20-4426-97af-b22a7d5a1aaa)
+Kuvakaappaus opettajan repositoriosta.
 
 
 DNS-palvelu toimii, koska ping kertoo palvelimen IP-osoitteen `10.66.0.21`. Myös yhteys on kunnossa koska kaikkiin neljä lähetettyä testipakettia tulivat takaisin lähettäjälle.
